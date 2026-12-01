@@ -35,8 +35,8 @@
 * **#9 Nhận diện & khắc phục lỗi:** Nói rõ nguyên nhân (mờ/mất góc) và hướng dẫn chụp lại, bỏ mã lỗi `403`[cite: 1, 3]
 
 ### Checklist trước khi gửi link FigJam
-- [ ] Ghi đủ số đo `px`, mã màu, cỡ chữ cạnh hình
-- [ ] Chỉ dùng thang xám (không dùng màu khác)
-- [ ] Bật quyền **Anyone with the link can view** trước khi copy link
+- [x] Ghi đủ số đo `px`, mã màu, cỡ chữ cạnh hình
+- [x] Chỉ dùng thang xám (không dùng màu khác)
+- [x] Bật quyền **Anyone with the link can view** trước khi copy link
 ## figjam
 link: https://www.figma.com/board/Hgv7cj5HQKD35jvOdiWAi6/Untitled?node-id=0-1&t=XhZCJDHHc78DZL8b-1
